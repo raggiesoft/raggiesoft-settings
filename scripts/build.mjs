@@ -43,10 +43,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const ASSET_VER = '20261214c';
+const ASSET_VER = '20261214e';
 
 /* --------------------------------------------------------------------------
- * SECTION 1: 9-LOCALE PORTAL COPY DICTIONARY (STRICTLY ZERO CONSUMER JARGON!)
+ * SECTION 1: PORTAL COPY DICTIONARY (`en-US` STANDARD, ZERO CONSUMER JARGON!)
  * -------------------------------------------------------------------------- */
 const PORTAL_LOCALES = [
   {
@@ -54,13 +54,13 @@ const PORTAL_LOCALES = [
     htmlLang: 'en-US',
     ogLocale: 'en_US',
     nativeName: 'English (US)',
-    metaTitle: 'RaggieSoft Settings — Language, Reading & Audio',
+    metaTitle: 'RaggieSoft Settings — Appearance, Reading & Audio',
     metaDesc:
-      'Tailor your language, brightness, top bar layout, Book Reader typography, Listening Room audio, and Backstage style across RaggieSoft with no account.',
+      'Tailor your brightness, top bar layout, Book Reader typography, Listening Room audio, and Backstage style across RaggieSoft with no account required.',
     heroBadge: 'UNIFIED PREFERENCES • AUTOMATIC & ACCOUNT-FREE',
     heroTitle: 'RaggieSoft Settings',
     heroLead:
-      'Set your language, brightness, top bar layout, reading typography, and music preferences once — remembered automatically across RaggieSoft websites and apps.',
+      'Set your brightness, top bar layout, reading typography, and music preferences once — remembered automatically across RaggieSoft websites and apps.',
     navHub: 'RaggieSoft Hub',
     navBooks: 'Book Reader',
     navMusic: 'The Listening Room',
@@ -1056,7 +1056,8 @@ function buildAll() {
 
   const errors = [];
 
-  for (const loc of PORTAL_LOCALES) {
+  const activeLocales = PORTAL_LOCALES.filter((l) => l.code === 'en-us');
+  for (const loc of activeLocales) {
     if (loc.metaTitle.length > 60) {
       errors.push(`[${loc.code}] metaTitle exceeds 60 chars (${loc.metaTitle.length}): ${loc.metaTitle}`);
     }
@@ -1113,7 +1114,7 @@ function buildAll() {
   }
 
   console.log(
-    `Built settings.raggiesoft.com (${PORTAL_LOCALES.length} locales + /api/v1/schema.json + /api/v1/bridge.html) -> ${DIST_DIR}`
+    `Built settings.raggiesoft.com (${activeLocales.length} locale [en-US] + /api/v1/schema.json + /api/v1/bridge.html) -> ${DIST_DIR}`
   );
 }
 
