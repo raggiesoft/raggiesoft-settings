@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/v1/bridge.html
+Sitemap: https://settings.raggiesoft.com/sitemap.xml

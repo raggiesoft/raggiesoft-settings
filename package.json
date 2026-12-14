@@ -1,0 +1,14 @@
+{
+  "name": "raggiesoft-settings",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RaggieSoft Settings (settings.raggiesoft.com) — 9-Language Account-Free Preferences Utility & Cross-PWA Settings API.",
+  "author": "Michael P. Ragsdale (https://raggiesoft.com)",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --serve",
+    "preview": "node scripts/build.mjs --serve"
+  }
+}

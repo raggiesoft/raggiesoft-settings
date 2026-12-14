@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>RaggieSoft Settings PWA Sync Bridge</title>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-settings.js?v=20261213a"></script>
+</head>
+<body>
+<script>
+  /**
+   * First-party cross-subdomain PWA preference bridge.
+   * Accepts postMessage calls ONLY from https://raggiesoft.com and https://*.raggiesoft.com
+   * so installed standalone PWAs can query or update network-wide preferences in-app.
+   */
+  (function () {
+    function isTrustedRaggieSoftOrigin(origin) {
+      if (!origin || typeof origin !== 'string') return false;
+      try {
+        var u = new URL(origin);
+        if (u.protocol !== 'https:' && u.hostname !== 'localhost') return false;
+        return u.hostname === 'raggiesoft.com' ||
+          u.hostname === 'localhost' ||
+          /\.raggiesoft\.com$/i.test(u.hostname);
+      } catch (_e) {
+        return false;
+      }
+    }
+
+    window.addEventListener('message', function (ev) {
+      if (!isTrustedRaggieSoftOrigin(ev.origin)) return;
+      var msg = ev.data;
+      if (!msg || typeof msg !== 'object') return;
+      var api = window.RaggieSoftSettings;
+      if (!api) return;
+
+      if (msg.type === 'rs-settings:bridge-get') {
+        var current = api.get();
+        ev.source.postMessage({
+          type: 'rs-settings:bridge-ack',
+          requestId: msg.requestId || null,
+          prefs: current,
+          compactToken: api.encodeCompactToken(current)
+        }, ev.origin);
+      } else if (msg.type === 'rs-settings:bridge-set' && msg.prefs) {
+        var saved = api.set(msg.prefs);
+        ev.source.postMessage({
+          type: 'rs-settings:bridge-ack',
+          requestId: msg.requestId || null,
+          prefs: saved,
+          compactToken: api.encodeCompactToken(saved)
+        }, ev.origin);
+      }
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="la" data-site-locale="la">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('raggiesoft-site-settings');
+        var mode = stored ? (JSON.parse(stored).theme || 'auto') : 'auto';
+        var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var root = document.documentElement;
+        if (mode === 'sepia') {
+          root.classList.add('theme-sepia');
+          root.setAttribute('data-theme', 'light');
+        } else if (mode === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+        } else if (mode === 'light') {
+          root.setAttribute('data-theme', 'light');
+        } else {
+          root.setAttribute('data-theme', sysDark ? 'dark' : 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <title>Pagina Non Inventa — Temperamenta RaggieSoft</title>
+  <meta name="description" content="Constitue linguam, lumen, ordinem regulae, litteras Lectoris Librorum et sonum Conclavis Auditionis per omnia RaggieSoft." />
+  <meta name="author" content="Michael P. Ragsdale" />
+  <meta name="robots" content="noindex, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RaggieSoft Settings" />
+  <meta property="og:locale" content="la_VA" />
+  <meta property="og:url" content="https://settings.raggiesoft.com/" />
+  <meta property="og:title" content="Temperamenta RaggieSoft — Lingua, Lectio &amp; Sonus" />
+  <meta property="og:description" content="Constitue linguam, lumen, ordinem regulae, litteras Lectoris Librorum et sonum Conclavis Auditionis per omnia RaggieSoft." />
+  <meta property="og:image" content="https://assets.raggiesoft.com/raggiesoft-corporate/images/logo/raggiesoft-logo.png" />
+  <meta property="og:image:secure_url" content="https://assets.raggiesoft.com/raggiesoft-corporate/images/logo/raggiesoft-logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Temperamenta RaggieSoft — Lingua, Lectio &amp; Sonus" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Temperamenta RaggieSoft — Lingua, Lectio &amp; Sonus" />
+  <meta name="twitter:description" content="Constitue linguam, lumen, ordinem regulae, litteras Lectoris Librorum et sonum Conclavis Auditionis per omnia RaggieSoft." />
+  <meta name="twitter:image" content="https://assets.raggiesoft.com/raggiesoft-corporate/images/logo/raggiesoft-logo.png" />
+  <meta name="twitter:image:alt" content="Temperamenta RaggieSoft — Lingua, Lectio &amp; Sonus" />
+
+  <link rel="icon" href="https://assets.raggiesoft.com/common/images/favicons/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="https://assets.raggiesoft.com/common/images/favicons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://assets.raggiesoft.com" crossorigin />
+  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-network.css?v=20261213a" />
+  <link rel="stylesheet" href="https://assets.raggiesoft.com/common/css/raggiesoft-settings.css?v=20261213a" />
+  <link rel="stylesheet" href="/assets/portal.css?v=20261213a" />
+</head>
+<body>
+  <a href="#main-content" class="sp-skip-link">Skip to settings</a>
+
+  <nav class="rs-network-bar" aria-label="RaggieSoft Network">
+    <div class="rs-network-bar-inner">
+      <span class="rs-network-label">+ RAGGIESOFT NETWORK:</span>
+      <ul class="rs-network-links">
+        <li><a href="https://raggiesoft.com">Hub</a></li>
+        <li><a href="https://books.raggiesoft.com">Ocean View</a></li>
+        <li><a href="https://music.raggiesoft.com">Engine Room</a></li>
+        <li><a href="https://settings.raggiesoft.com" aria-current="page" class="is-active">Settings</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="site-header">
+    <div class="sp-header-inner">
+      <a href="/" class="sp-brand">
+        <span class="sp-brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+            <circle cx="9" cy="6" r="2.2"></circle>
+            <circle cx="15" cy="12" r="2.2"></circle>
+            <circle cx="10" cy="18" r="2.2"></circle>
+          </svg>
+        </span>
+        <span>Temperamenta RaggieSoft</span>
+      </a>
+
+      <nav class="sp-desktop-nav" aria-label="RaggieSoft Properties">
+        <a href="https://raggiesoft.com" class="sp-nav-link">Vestibulum RaggieSoft</a>
+        <a href="https://books.raggiesoft.com" class="sp-nav-link">Book Reader</a>
+        <a href="https://music.raggiesoft.com" class="sp-nav-link">The Listening Room</a>
+        <a href="https://backstage.raggiesoft.com" class="sp-nav-link">Backstage</a>
+        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">Republica de Valdaura</a>
+        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">Castèld de Pieralta</a>
+      </nav>
+
+      <button
+        type="button"
+        id="sp-mobile-toggle"
+        class="sp-menu-toggle"
+        aria-label="Aperi indicem navigationis"
+        aria-controls="header-navigation-panel"
+        aria-expanded="false"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="header-navigation-panel" class="sp-mobile-drawer" hidden>
+      <nav class="sp-mobile-links" aria-label="Mobile Navigation">
+        <a href="https://raggiesoft.com" class="sp-nav-link">Vestibulum RaggieSoft</a>
+        <a href="https://books.raggiesoft.com" class="sp-nav-link">Book Reader</a>
+        <a href="https://music.raggiesoft.com" class="sp-nav-link">The Listening Room</a>
+        <a href="https://backstage.raggiesoft.com" class="sp-nav-link">Backstage</a>
+        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">Republica de Valdaura</a>
+        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">Castèld de Pieralta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="sp-main">
+    <div style="background:var(--sp-surface);border:1px solid var(--sp-border);border-radius:18px;padding:2.2rem 1.6rem;max-width:640px;">
+        <h1 class="sp-hero-title" style="margin-top:0;">Haec Pagina Non Inventa Est</h1>
+        <p class="sp-hero-lead" style="margin-bottom:1.4rem;">Redi ad sedem primariam Temperamentorum RaggieSoft.</p>
+        <a href="/" class="rss-btn rss-btn-primary">Aperi Temperamenta</a>
+      </div>
+  </main>
+
+  <footer class="sp-footer">
+    <div class="sp-footer-inner">
+      <div class="sp-footer-links">
+        <a href="https://raggiesoft.com">RaggieSoft Hub</a>
+        <a href="https://books.raggiesoft.com">RaggieSoft Book Reader</a>
+        <a href="https://music.raggiesoft.com">The Listening Room</a>
+        <a href="https://backstage.raggiesoft.com">RaggieSoft Backstage</a>
+        <a href="https://launcher.raggiesoft.com">Desktop Apps</a>
+        <a href="https://raggiesoft.com/about/privacy">Privacy Policy</a>
+        <a href="https://raggiesoft.com/about/terms">Terms of Service</a>
+        <a href="https://raggiesoft.com/about/ai-disclaimer">AI Transparency</a>
+      </div>
+      <div class="sp-disclaimer" role="note">
+        <strong>Work of Fiction Disclaimer:</strong> All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing &ldquo;LLC&rdquo;, &ldquo;Trust&rdquo;, or &ldquo;Holdings&rdquo; across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.
+      </div>
+      <p style="margin:0;">
+        &copy; 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the
+        <a href="https://opensource.org/licenses/MIT" style="color:inherit;font-weight:700;">MIT License</a>;
+        creative works licensed under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color:inherit;font-weight:700;">CC BY-SA 4.0</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('sp-mobile-toggle');
+      var panel = document.getElementById('header-navigation-panel');
+      if (!btn || !panel) return;
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+        panel.hidden = open;
+      });
+    })();
+  </script>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-settings.js?v=20261213a" defer></script>
+  <script src="https://assets.raggiesoft.com/common/js/raggiesoft-network.js?v=20261213a" defer></script>
+</body>
+</html>

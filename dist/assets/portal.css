@@ -1,0 +1,267 @@
+/**
+ * RaggieSoft Settings Portal Stylesheet (https://settings.raggiesoft.com)
+ * Adaptive Light, Dark, and Warm Sepia surfaces with >= 7:1 primary text contrast
+ * and a single-row <= 768px mobile header collapsing into #header-navigation-panel.
+ */
+:root {
+  --sp-bg: #f1f5f9;
+  --sp-surface: #ffffff;
+  --sp-border: #cbd5e1;
+  --sp-heading: #0f172a;
+  --sp-text: #1e293b;
+  --sp-muted: #475569;
+  --sp-accent: #1d4ed8;
+  --sp-accent-soft: #dbeafe;
+  --sp-header-bg: rgba(255, 255, 255, 0.94);
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]):not(.theme-sepia) {
+    --sp-bg: #060911;
+    --sp-surface: #0f172a;
+    --sp-border: #263349;
+    --sp-heading: #f8fafc;
+    --sp-text: #e2e8f0;
+    --sp-muted: #cbd5e1;
+    --sp-accent: #60a5fa;
+    --sp-accent-soft: rgba(59, 130, 246, 0.18);
+    --sp-header-bg: rgba(11, 16, 28, 0.94);
+  }
+}
+
+html[data-theme="dark"] {
+  --sp-bg: #060911;
+  --sp-surface: #0f172a;
+  --sp-border: #263349;
+  --sp-heading: #f8fafc;
+  --sp-text: #e2e8f0;
+  --sp-muted: #cbd5e1;
+  --sp-accent: #60a5fa;
+  --sp-accent-soft: rgba(59, 130, 246, 0.18);
+  --sp-header-bg: rgba(11, 16, 28, 0.94);
+}
+
+html.theme-sepia {
+  --sp-bg: #efe6d2;
+  --sp-surface: #fbf6ea;
+  --sp-border: #cbbba0;
+  --sp-heading: #2b2116;
+  --sp-text: #382c1e;
+  --sp-muted: #5c4b37;
+  --sp-accent: #9a3412;
+  --sp-accent-soft: #ffedd5;
+  --sp-header-bg: rgba(251, 246, 234, 0.95);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--sp-bg);
+  color: var(--sp-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+.sp-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  padding: 0.7rem 1.1rem;
+  background: var(--sp-accent);
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 0 0 10px 0;
+}
+
+.sp-skip-link:focus {
+  left: 0;
+}
+
+/* Single-Row Site Header (collapses cleanly below 980px / 768px) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--sp-header-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--sp-border);
+}
+
+.sp-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  height: 58px;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.sp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--sp-heading);
+  font-weight: 800;
+  font-size: 1.02rem;
+  white-space: nowrap;
+}
+
+.sp-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--sp-accent-soft);
+  color: var(--sp-accent);
+}
+
+.sp-desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.sp-nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0.35rem 0.7rem;
+  border-radius: 8px;
+  color: var(--sp-text);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.sp-nav-link:hover {
+  background: var(--sp-accent-soft);
+  color: var(--sp-heading);
+}
+
+.sp-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--sp-border);
+  background: var(--sp-surface);
+  color: var(--sp-heading);
+  cursor: pointer;
+}
+
+.sp-mobile-drawer {
+  border-top: 1px solid var(--sp-border);
+  background: var(--sp-surface);
+  padding: 0.85rem 1.25rem 1.15rem;
+}
+
+.sp-mobile-drawer[hidden] {
+  display: none !important;
+}
+
+.sp-mobile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+@media (max-width: 960px) {
+  .sp-desktop-nav {
+    display: none;
+  }
+  .sp-menu-toggle {
+    display: inline-flex;
+  }
+}
+
+/* Hero Banner & Main Container */
+.sp-main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.85rem 1.25rem 3.5rem;
+}
+
+.sp-hero {
+  margin-bottom: 1.5rem;
+}
+
+.sp-hero-badge {
+  display: inline-block;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: var(--sp-accent-soft);
+  color: var(--sp-accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+
+.sp-hero-title {
+  margin: 0.55rem 0 0.45rem;
+  font-size: clamp(1.85rem, 3.3vw, 2.55rem);
+  font-weight: 850;
+  letter-spacing: -0.02em;
+  color: var(--sp-heading);
+  line-height: 1.15;
+}
+
+.sp-hero-lead {
+  margin: 0;
+  max-width: 760px;
+  font-size: 1.02rem;
+  color: var(--sp-muted);
+}
+
+/* Footer & Mandatory Fictitious Entities Notice */
+.sp-footer {
+  border-top: 1px solid var(--sp-border);
+  background: var(--sp-surface);
+  padding: 2rem 1.25rem 2.6rem;
+}
+
+.sp-footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  font-size: 0.85rem;
+  color: var(--sp-muted);
+}
+
+.sp-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.sp-footer-links a {
+  color: var(--sp-heading);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.sp-footer-links a:hover {
+  text-decoration: underline;
+}
+
+.sp-disclaimer {
+  padding: 0.95rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid var(--sp-border);
+  background: var(--sp-bg);
+  line-height: 1.55;
+  margin-bottom: 0.9rem;
+}

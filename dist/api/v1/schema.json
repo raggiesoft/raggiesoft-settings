@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "portalUrl": "https://settings.raggiesoft.com/",
+  "sdkScriptUrl": "https://assets.raggiesoft.com/common/js/raggiesoft-settings.js",
+  "sdkStylesheetUrl": "https://assets.raggiesoft.com/common/css/raggiesoft-settings.css",
+  "bridgeUrl": "https://settings.raggiesoft.com/api/v1/bridge.html",
+  "desktopProtocol": "raggiesoft-settings://apply?s=",
+  "cookie": {
+    "name": "rs_prefs_v1",
+    "localeCookieName": "rs_valdaura_locale",
+    "uiShellCookieName": "rs_ui_shell_prefs",
+    "domain": ".raggiesoft.com",
+    "path": "/",
+    "maxAgeSeconds": 31536000,
+    "sameSite": "Lax"
+  },
+  "desktopPaths": {
+    "windowsRoamingJson": "%APPDATA%\\RaggieSoft\\preferences.json",
+    "windowsUiShellJson": "%LOCALAPPDATA%\\RaggieSoft\\ui-preferences.json",
+    "windowsBroadcastMessage": "RaggieSoft.PreferencesChanged",
+    "macApplicationSupportJson": "~/Library/Application Support/RaggieSoft/preferences.json",
+    "macAppGroupSuite": "group.com.raggiesoft.shared",
+    "macDistributedNotification": "com.raggiesoft.preferencesChanged"
+  },
+  "supportedLocales": [
+    {
+      "code": "en-us",
+      "htmlLang": "en-US",
+      "nativeName": "English (US)",
+      "suppressTranslate": false
+    },
+    {
+      "code": "x-valdauran",
+      "htmlLang": "x-valdauran",
+      "nativeName": "Valdauràn",
+      "suppressTranslate": true
+    },
+    {
+      "code": "fr-ca",
+      "htmlLang": "fr-CA",
+      "nativeName": "Français (CA)",
+      "suppressTranslate": false
+    },
+    {
+      "code": "en-gb",
+      "htmlLang": "en-GB",
+      "nativeName": "English (UK)",
+      "suppressTranslate": false
+    },
+    {
+      "code": "en-ca",
+      "htmlLang": "en-CA",
+      "nativeName": "English (CA)",
+      "suppressTranslate": false
+    },
+    {
+      "code": "de",
+      "htmlLang": "de",
+      "nativeName": "Deutsch",
+      "suppressTranslate": false
+    },
+    {
+      "code": "fr",
+      "htmlLang": "fr",
+      "nativeName": "Français",
+      "suppressTranslate": false
+    },
+    {
+      "code": "cs",
+      "htmlLang": "cs",
+      "nativeName": "Čeština",
+      "suppressTranslate": false
+    },
+    {
+      "code": "la",
+      "htmlLang": "la",
+      "nativeName": "Latina",
+      "suppressTranslate": false
+    }
+  ],
+  "defaults": {
+    "general": {
+      "locale": "en-us",
+      "colorMode": "auto",
+      "reducedMotion": "auto"
+    },
+    "layout": {
+      "consumerDefaultUiMode": "workstation_classic",
+      "ribbonExpanded": false,
+      "ribbonShowMenuBar": false
+    },
+    "books": {
+      "theme": "auto",
+      "fontFamily": "system",
+      "fontSize": 1.15,
+      "lineHeight": "1.8",
+      "readingFlow": "paged",
+      "pageSpread": "auto",
+      "lineFocusMode": "off",
+      "footerStatusMode": "pages",
+      "width": "default",
+      "translationMode": "original",
+      "autoPlayAudio": false,
+      "customThemeEnabled": true,
+      "eveningWindDown": false,
+      "showOfflineCta": true,
+      "launchBehavior": "home"
+    },
+    "music": {
+      "preferredDsp": "spotify",
+      "autoplayDeepLinks": false,
+      "colorMode": "auto",
+      "theme": "studio",
+      "streamingQuality": "auto",
+      "soundPreset": "studio",
+      "crossfadeSeconds": 0
+    },
+    "backstage": {
+      "colorScheme": "system",
+      "visualStyle": "default",
+      "palette": "default"
+    }
+  },
+  "enums": {
+    "generalColorMode": [
+      "auto",
+      "light",
+      "dark",
+      "sepia"
+    ],
+    "reducedMotion": [
+      "auto",
+      "reduce"
+    ],
+    "consumerDefaultUiMode": [
+      "workstation_classic",
+      "fluent_compact",
+      "tabbed_ribbon"
+    ],
+    "bookTheme": [
+      "auto",
+      "sepia-system",
+      "light",
+      "sepia",
+      "dark",
+      "dark-sepia"
+    ],
+    "bookFontFamily": [
+      "system",
+      "georgia",
+      "lora",
+      "inter",
+      "atkinson",
+      "opendyslexic"
+    ],
+    "bookLineHeight": [
+      "1.4",
+      "1.6",
+      "1.8",
+      "2.0"
+    ],
+    "bookReadingFlow": [
+      "paged",
+      "scroll"
+    ],
+    "bookPageSpread": [
+      "auto",
+      "single"
+    ],
+    "bookLineFocusMode": [
+      "off",
+      "narrow",
+      "wide"
+    ],
+    "bookFooterStatusMode": [
+      "pages",
+      "time",
+      "minimal"
+    ],
+    "bookWidth": [
+      "default",
+      "wide",
+      "full"
+    ],
+    "bookTranslationMode": [
+      "original",
+      "translated"
+    ],
+    "bookLaunchBehavior": [
+      "home",
+      "resume"
+    ],
+    "musicPreferredDsp": [
+      "spotify",
+      "apple",
+      "amazon",
+      "youtube"
+    ],
+    "musicColorMode": [
+      "auto",
+      "light",
+      "dark"
+    ],
+    "musicTheme": [
+      "studio",
+      "industrial",
+      "sepia",
+      "stardust",
+      "solstice"
+    ],
+    "musicStreamingQuality": [
+      "auto",
+      "high",
+      "saver"
+    ],
+    "musicSoundPreset": [
+      "studio",
+      "vinyl",
+      "vocals",
+      "night"
+    ],
+    "musicCrossfadeSeconds": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "backstageColorScheme": [
+      "system",
+      "light",
+      "dark"
+    ],
+    "backstageVisualStyle": [
+      "default",
+      "awesome",
+      "glossy",
+      "mellow",
+      "premium"
+    ],
+    "backstagePalette": [
+      "default",
+      "elegant",
+      "natural",
+      "vogue"
+    ]
+  }
+}
