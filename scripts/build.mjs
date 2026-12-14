@@ -43,7 +43,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const ASSET_VER = '20261213b';
+const ASSET_VER = '20261214a';
 
 /* --------------------------------------------------------------------------
  * SECTION 1: 9-LOCALE PORTAL COPY DICTIONARY (STRICTLY ZERO CONSUMER JARGON!)
@@ -68,6 +68,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Open navigation menu',
+    skipLabel: 'Skip to settings',
+    footApps: 'Desktop Apps',
+    footPrivacy: 'Privacy Policy',
+    footTerms: 'Terms of Service',
+    footAi: 'AI Transparency',
+    fictionLabel: 'Work of Fiction Disclaimer:',
+    fictionBody: 'All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing “LLC”, “Trust”, or “Holdings” across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the MIT License; creative works licensed under CC BY-SA 4.0.',
     notFoundTitle: 'Page Not Found — RaggieSoft Settings',
     notFoundHeading: 'We Could Not Find That Settings Page',
     notFoundBody: 'Return to the main RaggieSoft Settings control center to adjust your language, reading, and audio preferences.',
@@ -93,6 +101,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Dobrir lo menú de navigacion',
+    skipLabel: 'Anar a las preferèncias',
+    footApps: 'Aplicacions de burèu',
+    footPrivacy: 'Politica de vida privada',
+    footTerms: 'Condicions d’utilizacion',
+    footAi: 'Transparéncia IA',
+    fictionLabel: 'Mencion d’Òbra de Ficcion :',
+    fictionBody: 'Totes los romans, racontes, personatges, gropes musicals, biografias, universitats (incluses CPI e VDU), republicas e monuments (incluses Republica de Valdaura e Castèld de Pieralta), societats (OmniCorp, Apex Records), rets de transpòrt e tota entitat portant « LLC », « Trust » o « Holdings » dins l’univèrs RaggieSoft son d’òbras de ficcion. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives e RaggieSoft Story Crossroads son de noms de marca creatius personals de Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logicial jos licéncia MIT ; òbras creativas jos licéncia CC BY-SA 4.0.',
     notFoundTitle: 'Pagina Introbabla — Preferèncias RaggieSoft',
     notFoundHeading: ' Avèm Pas Trobat Aquela Pagina',
     notFoundBody: 'Tornatz al centre principal de las Preferèncias RaggieSoft.',
@@ -117,6 +133,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Ouvrir le menu de navigation',
+    skipLabel: 'Aller aux paramètres',
+    footApps: 'Applications de bureau',
+    footPrivacy: 'Politique de confidentialité',
+    footTerms: 'Conditions d’utilisation',
+    footAi: 'Transparence IA',
+    fictionLabel: 'Avis d’œuvre de fiction :',
+    fictionBody: 'L’ensemble des romans, récits, personnages, groupes de musique, biographies, universités (dont CPI et VDU), républiques et lieux (dont Republica de Valdaura et Castèld de Pieralta), entreprises (dont OmniCorp et Apex Records), réseaux de transport et toute entité portant la mention « LLC », « Trust » ou « Holdings » dans l’univers RaggieSoft relèvent de la fiction. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads sont des noms de marque créatifs personnels de Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logiciel sous licence MIT ; œuvres créatives sous licence CC BY-SA 4.0.',
     notFoundTitle: 'Page introuvable — Paramètres RaggieSoft',
     notFoundHeading: 'Cette page de paramètres est introuvable',
     notFoundBody: 'Revenez au tableau principal des Paramètres RaggieSoft.',
@@ -141,6 +165,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Open navigation menu',
+    skipLabel: 'Skip to settings',
+    footApps: 'Desktop Apps',
+    footPrivacy: 'Privacy Policy',
+    footTerms: 'Terms of Service',
+    footAi: 'AI Transparency',
+    fictionLabel: 'Work of Fiction Disclaimer:',
+    fictionBody: 'All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing “LLC”, “Trust”, or “Holdings” across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the MIT License; creative works licensed under CC BY-SA 4.0.',
     notFoundTitle: 'Page Not Found — RaggieSoft Settings',
     notFoundHeading: 'We Could Not Find That Settings Page',
     notFoundBody: 'Return to the main RaggieSoft Settings hub.',
@@ -165,6 +197,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Open navigation menu',
+    skipLabel: 'Skip to settings',
+    footApps: 'Desktop Apps',
+    footPrivacy: 'Privacy Policy',
+    footTerms: 'Terms of Service',
+    footAi: 'AI Transparency',
+    fictionLabel: 'Work of Fiction Disclaimer:',
+    fictionBody: 'All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing “LLC”, “Trust”, or “Holdings” across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the MIT License; creative works licensed under CC BY-SA 4.0.',
     notFoundTitle: 'Page Not Found — RaggieSoft Settings',
     notFoundHeading: 'We Could Not Find That Settings Page',
     notFoundBody: 'Return to the main RaggieSoft Settings hub.',
@@ -189,6 +229,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Navigationsmenü öffnen',
+    skipLabel: 'Zu den Einstellungen springen',
+    footApps: 'Desktop-Apps',
+    footPrivacy: 'Datenschutzerklärung',
+    footTerms: 'Nutzungsbedingungen',
+    footAi: 'KI-Transparenz',
+    fictionLabel: 'Hinweis zu fiktiven Werken:',
+    fictionBody: 'Alle Romane, Geschichten, Figuren, Bands, Biografien, Universitäten (einschließlich CPI und VDU), Republiken und Schauplätze (einschließlich Republica de Valdaura und Castèld de Pieralta), Unternehmen (OmniCorp, Apex Records), Verkehrsbetriebe sowie jede Bezeichnung mit „LLC“, „Trust“ oder „Holdings“ im RaggieSoft-Universum sind frei erfunden. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives und RaggieSoft Story Crossroads sind persönliche kreative Markennamen von Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software unter MIT-Lizenz; kreative Werke unter CC BY-SA 4.0.',
     notFoundTitle: 'Seite nicht gefunden — RaggieSoft Einstellungen',
     notFoundHeading: 'Diese Einstellungsseite wurde nicht gefunden',
     notFoundBody: 'Kehren Sie zur Hauptseite der RaggieSoft Einstellungen zurück.',
@@ -213,6 +261,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Ouvrir le menu de navigation',
+    skipLabel: 'Aller aux paramètres',
+    footApps: 'Applications de bureau',
+    footPrivacy: 'Politique de confidentialité',
+    footTerms: 'Conditions d’utilisation',
+    footAi: 'Transparence IA',
+    fictionLabel: 'Avis d’œuvre de fiction :',
+    fictionBody: 'L’ensemble des romans, récits, personnages, groupes de musique, biographies, universités (dont CPI et VDU), républiques et lieux (dont Republica de Valdaura et Castèld de Pieralta), entreprises (dont OmniCorp et Apex Records), réseaux de transport et toute entité portant la mention « LLC », « Trust » ou « Holdings » dans l’univers RaggieSoft relèvent de la fiction. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads sont des noms de marque créatifs personnels de Michael P. Ragsdale.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logiciel sous licence MIT ; œuvres créatives sous licence CC BY-SA 4.0.',
     notFoundTitle: 'Page introuvable — Paramètres RaggieSoft',
     notFoundHeading: 'Cette page de paramètres est introuvable',
     notFoundBody: 'Revenez au tableau principal des Paramètres RaggieSoft.',
@@ -237,6 +293,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Otevřít navigační nabídku',
+    skipLabel: 'Přejít na nastavení',
+    footApps: 'Aplikace pro počítač',
+    footPrivacy: 'Ochrana soukromí',
+    footTerms: 'Podmínky užití',
+    footAi: 'Transparentnost AI',
+    fictionLabel: 'Upozornění na fiktivní dílo:',
+    fictionBody: 'Všechny romány, příběhy, postavy, kapely, životopisy, univerzity (včetně CPI a VDU), republiky a památky (včetně Republica de Valdaura a Castèld de Pieralta), společnosti (OmniCorp, Apex Records), dopravní podniky i jakékoli názvy obsahující „LLC“, „Trust“ či „Holdings“ ve světě RaggieSoft jsou fiktivní. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives a RaggieSoft Story Crossroads jsou osobní tvůrčí značky Michaela P. Ragsdala.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software pod licencí MIT; tvůrčí díla pod licencí CC BY-SA 4.0.',
     notFoundTitle: 'Stránka nenalezena — Nastavení RaggieSoft',
     notFoundHeading: 'Tuto stránku nastavení se nepodařilo najít',
     notFoundBody: 'Vraťte se na hlavní stránku Nastavení RaggieSoft.',
@@ -261,6 +325,14 @@ const PORTAL_LOCALES = [
     navValdaura: 'Republica de Valdaura',
     navPieralta: 'Castèld de Pieralta',
     menuToggleLabel: 'Aperi indicem navigationis',
+    skipLabel: 'Transi ad temperamenta',
+    footApps: 'Instrumenta Computatri',
+    footPrivacy: 'Lex Secreti',
+    footTerms: 'Leges Usus',
+    footAi: 'Ratio Artis Machinalis',
+    fictionLabel: 'Monitum de Opere Ficto:',
+    fictionBody: 'Omnes fabulae, personae, greges musici, vitae, academiae (inter quas CPI et VDU), res publicae et monumenta (inter quae Republica de Valdaura et Castèld de Pieralta), societates (OmniCorp, Apex Records) atque nomina cum « LLC », « Trust » vel « Holdings » per orbem RaggieSoft ficta sunt. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads nomina propria Michaelis P. Ragsdale sunt.',
+    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Programmata sub licentia MIT; opera creativa sub CC BY-SA 4.0.',
     notFoundTitle: 'Pagina Non Inventa — Temperamenta RaggieSoft',
     notFoundHeading: 'Haec Pagina Non Inventa Est',
     notFoundBody: 'Redi ad sedem primariam Temperamentorum RaggieSoft.',
@@ -567,16 +639,18 @@ function renderPortalHtml(loc, isNotFound = false) {
     : '\n  <link rel="canonical" href="https://settings.raggiesoft.com/" />';
   const ogImage = 'https://assets.raggiesoft.com/raggiesoft-corporate/images/logo/raggiesoft-logo.png';
 
+  const enFallback = PORTAL_LOCALES[0];
+  const L = Object.assign({}, enFallback, loc);
   const mainInnerHtml = isNotFound
     ? `<div style="background:var(--sp-surface);border:1px solid var(--sp-border);border-radius:18px;padding:2.2rem 1.6rem;max-width:640px;">
-        <h1 class="sp-hero-title" style="margin-top:0;">${escapeHtml(loc.notFoundHeading)}</h1>
-        <p class="sp-hero-lead" style="margin-bottom:1.4rem;">${escapeHtml(loc.notFoundBody)}</p>
-        <a href="/" class="rss-btn rss-btn-primary">${escapeHtml(loc.notFoundCta)}</a>
+        <h1 class="sp-hero-title" style="margin-top:0;" data-sp-i18n="notFoundHeading">${escapeHtml(L.notFoundHeading)}</h1>
+        <p class="sp-hero-lead" style="margin-bottom:1.4rem;" data-sp-i18n="notFoundBody">${escapeHtml(L.notFoundBody)}</p>
+        <a href="/" class="rss-btn rss-btn-primary" data-sp-i18n="notFoundCta">${escapeHtml(L.notFoundCta)}</a>
       </div>`
     : `<section class="sp-hero">
-        <span class="sp-hero-badge">${escapeHtml(loc.heroBadge)}</span>
-        <h1 class="sp-hero-title">${escapeHtml(loc.heroTitle)}</h1>
-        <p class="sp-hero-lead">${escapeHtml(loc.heroLead)}</p>
+        <span class="sp-hero-badge" data-sp-i18n="heroBadge">${escapeHtml(L.heroBadge)}</span>
+        <h1 class="sp-hero-title" data-sp-i18n="heroTitle">${escapeHtml(L.heroTitle)}</h1>
+        <p class="sp-hero-lead" data-sp-i18n="heroLead">${escapeHtml(L.heroLead)}</p>
       </section>
       <rs-settings-panel></rs-settings-panel>`;
 
@@ -637,7 +711,7 @@ function renderPortalHtml(loc, isNotFound = false) {
   <link rel="stylesheet" href="/assets/portal.css?v=${ASSET_VER}" />
 </head>
 <body>
-  <a href="#main-content" class="sp-skip-link">Skip to settings</a>
+  <a href="#main-content" class="sp-skip-link" data-sp-i18n="skipLabel">${escapeHtml(L.skipLabel)}</a>
 
   <nav class="rs-network-bar" aria-label="RaggieSoft Network">
     <div class="rs-network-bar-inner">
@@ -664,23 +738,24 @@ function renderPortalHtml(loc, isNotFound = false) {
             <circle cx="10" cy="18" r="2.2"></circle>
           </svg>
         </span>
-        <span>${escapeHtml(loc.heroTitle)}</span>
+        <span data-sp-i18n="heroTitle">${escapeHtml(L.heroTitle)}</span>
       </a>
 
       <nav class="sp-desktop-nav" aria-label="RaggieSoft Properties">
-        <a href="https://raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navHub)}</a>
-        <a href="https://books.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navBooks)}</a>
-        <a href="https://music.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navMusic)}</a>
-        <a href="https://backstage.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navBackstage)}</a>
-        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(loc.navValdaura)}</a>
-        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(loc.navPieralta)}</a>
+        <a href="https://raggiesoft.com" class="sp-nav-link" data-sp-i18n="navHub">${escapeHtml(L.navHub)}</a>
+        <a href="https://books.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navBooks">${escapeHtml(L.navBooks)}</a>
+        <a href="https://music.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navMusic">${escapeHtml(L.navMusic)}</a>
+        <a href="https://backstage.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navBackstage">${escapeHtml(L.navBackstage)}</a>
+        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(L.navValdaura)}</a>
+        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(L.navPieralta)}</a>
       </nav>
 
       <button
         type="button"
         id="sp-mobile-toggle"
         class="sp-menu-toggle"
-        aria-label="${escapeHtml(loc.menuToggleLabel)}"
+        aria-label="${escapeHtml(L.menuToggleLabel)}"
+        data-sp-aria="menuToggleLabel"
         aria-controls="header-navigation-panel"
         aria-expanded="false"
       >
@@ -694,12 +769,12 @@ function renderPortalHtml(loc, isNotFound = false) {
 
     <div id="header-navigation-panel" class="sp-mobile-drawer" hidden>
       <nav class="sp-mobile-links" aria-label="Mobile Navigation">
-        <a href="https://raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navHub)}</a>
-        <a href="https://books.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navBooks)}</a>
-        <a href="https://music.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navMusic)}</a>
-        <a href="https://backstage.raggiesoft.com" class="sp-nav-link">${escapeHtml(loc.navBackstage)}</a>
-        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(loc.navValdaura)}</a>
-        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(loc.navPieralta)}</a>
+        <a href="https://raggiesoft.com" class="sp-nav-link" data-sp-i18n="navHub">${escapeHtml(L.navHub)}</a>
+        <a href="https://books.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navBooks">${escapeHtml(L.navBooks)}</a>
+        <a href="https://music.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navMusic">${escapeHtml(L.navMusic)}</a>
+        <a href="https://backstage.raggiesoft.com" class="sp-nav-link" data-sp-i18n="navBackstage">${escapeHtml(L.navBackstage)}</a>
+        <a href="https://valdaura.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(L.navValdaura)}</a>
+        <a href="https://pieralta.raggiesoft.com" class="sp-nav-link" lang="x-valdauran" translate="no">${escapeHtml(L.navPieralta)}</a>
       </nav>
     </div>
   </header>
@@ -711,29 +786,89 @@ function renderPortalHtml(loc, isNotFound = false) {
   <footer class="sp-footer">
     <div class="sp-footer-inner">
       <div class="sp-footer-links">
-        <a href="https://raggiesoft.com">RaggieSoft Hub</a>
-        <a href="https://books.raggiesoft.com">RaggieSoft Book Reader</a>
-        <a href="https://music.raggiesoft.com">The Listening Room</a>
-        <a href="https://backstage.raggiesoft.com">RaggieSoft Backstage</a>
-        <a href="https://launcher.raggiesoft.com">Desktop Apps</a>
-        <a href="https://raggiesoft.com/about/privacy">Privacy Policy</a>
-        <a href="https://raggiesoft.com/about/terms">Terms of Service</a>
-        <a href="https://raggiesoft.com/about/ai-disclaimer">AI Transparency</a>
+        <a href="https://raggiesoft.com" data-sp-i18n="navHub">${escapeHtml(L.navHub)}</a>
+        <a href="https://books.raggiesoft.com" data-sp-i18n="navBooks">${escapeHtml(L.navBooks)}</a>
+        <a href="https://music.raggiesoft.com" data-sp-i18n="navMusic">${escapeHtml(L.navMusic)}</a>
+        <a href="https://backstage.raggiesoft.com" data-sp-i18n="navBackstage">${escapeHtml(L.navBackstage)}</a>
+        <a href="https://launcher.raggiesoft.com" data-sp-i18n="footApps">${escapeHtml(L.footApps)}</a>
+        <a href="https://raggiesoft.com/about/privacy" data-sp-i18n="footPrivacy">${escapeHtml(L.footPrivacy)}</a>
+        <a href="https://raggiesoft.com/about/terms" data-sp-i18n="footTerms">${escapeHtml(L.footTerms)}</a>
+        <a href="https://raggiesoft.com/about/ai-disclaimer" data-sp-i18n="footAi">${escapeHtml(L.footAi)}</a>
       </div>
       <div class="sp-disclaimer" role="note">
-        <strong>Work of Fiction Disclaimer:</strong> All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing &ldquo;LLC&rdquo;, &ldquo;Trust&rdquo;, or &ldquo;Holdings&rdquo; across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.
+        <strong data-sp-i18n="fictionLabel">${escapeHtml(L.fictionLabel)}</strong> <span data-sp-i18n="fictionBody">${escapeHtml(L.fictionBody)}</span>
       </div>
-      <p style="margin:0;">
-        &copy; 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the
-        <a href="https://opensource.org/licenses/MIT" style="color:inherit;font-weight:700;">MIT License</a>;
-        creative works licensed under
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color:inherit;font-weight:700;">CC BY-SA 4.0</a>.
-      </p>
+      <p style="margin:0;" data-sp-i18n="licenseLine">${escapeHtml(L.licenseLine)}</p>
     </div>
   </footer>
 
   <script>
     (function () {
+      var PORTAL_COPY = ${JSON.stringify(
+        Object.fromEntries(
+          PORTAL_LOCALES.map((item) => [item.code, Object.assign({}, enFallback, item)])
+        )
+      )};
+      var IS_404 = ${isNotFound ? 'true' : 'false'};
+
+      function readLocaleCookie() {
+        try {
+          var parts = (document.cookie || '').split(';');
+          for (var i = 0; i < parts.length; i++) {
+            var kv = parts[i].trim();
+            if (kv.indexOf('rs_valdaura_locale=') === 0) {
+              return decodeURIComponent(kv.slice(19)).toLowerCase();
+            }
+          }
+        } catch (e) {}
+        return '';
+      }
+
+      function applyPortalOuterLocale(rawCode) {
+        var code = String(rawCode || '').toLowerCase();
+        if (!PORTAL_COPY[code]) {
+          code = readLocaleCookie();
+        }
+        if (!PORTAL_COPY[code]) return;
+        var entry = PORTAL_COPY[code];
+        document.title = IS_404 ? entry.notFoundTitle : entry.metaTitle;
+        var root = document.documentElement;
+        root.setAttribute('lang', entry.htmlLang || 'en-US');
+        root.setAttribute('data-site-locale', code);
+        var existingMeta = document.head ? document.head.querySelector('meta[name="google"][content="notranslate"]') : null;
+        if (entry.suppressTranslate) {
+          root.setAttribute('translate', 'no');
+          root.classList.add('notranslate');
+          if (!existingMeta && document.head) {
+            var m = document.createElement('meta');
+            m.setAttribute('name', 'google');
+            m.setAttribute('content', 'notranslate');
+            document.head.appendChild(m);
+          }
+        } else {
+          root.removeAttribute('translate');
+          root.classList.remove('notranslate');
+          if (existingMeta && existingMeta.parentNode) existingMeta.parentNode.removeChild(existingMeta);
+        }
+
+        var nodes = document.querySelectorAll('[data-sp-i18n]');
+        for (var n = 0; n < nodes.length; n++) {
+          var key = nodes[n].getAttribute('data-sp-i18n');
+          if (key && entry[key]) nodes[n].textContent = entry[key];
+        }
+        var ariaNodes = document.querySelectorAll('[data-sp-aria]');
+        for (var a = 0; a < ariaNodes.length; a++) {
+          var aKey = ariaNodes[a].getAttribute('data-sp-aria');
+          if (aKey && entry[aKey]) ariaNodes[a].setAttribute('aria-label', entry[aKey]);
+        }
+      }
+
+      applyPortalOuterLocale('');
+      window.addEventListener('rs:locale-change', function (ev) {
+        var next = ev && ev.detail && ev.detail.locale ? ev.detail.locale : '';
+        applyPortalOuterLocale(next);
+      });
+
       var btn = document.getElementById('sp-mobile-toggle');
       var panel = document.getElementById('header-navigation-panel');
       if (!btn || !panel) return;
