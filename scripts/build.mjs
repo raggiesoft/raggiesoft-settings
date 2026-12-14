@@ -43,7 +43,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const ASSET_VER = '20261213a';
+const ASSET_VER = '20261213b';
 
 /* --------------------------------------------------------------------------
  * SECTION 1: 9-LOCALE PORTAL COPY DICTIONARY (STRICTLY ZERO CONSUMER JARGON!)
