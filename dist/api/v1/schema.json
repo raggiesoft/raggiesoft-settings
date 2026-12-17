@@ -28,54 +28,6 @@
       "htmlLang": "en-US",
       "nativeName": "English (US)",
       "suppressTranslate": false
-    },
-    {
-      "code": "x-valdauran",
-      "htmlLang": "x-valdauran",
-      "nativeName": "Valdauràn",
-      "suppressTranslate": true
-    },
-    {
-      "code": "fr-ca",
-      "htmlLang": "fr-CA",
-      "nativeName": "Français (CA)",
-      "suppressTranslate": false
-    },
-    {
-      "code": "en-gb",
-      "htmlLang": "en-GB",
-      "nativeName": "English (UK)",
-      "suppressTranslate": false
-    },
-    {
-      "code": "en-ca",
-      "htmlLang": "en-CA",
-      "nativeName": "English (CA)",
-      "suppressTranslate": false
-    },
-    {
-      "code": "de",
-      "htmlLang": "de",
-      "nativeName": "Deutsch",
-      "suppressTranslate": false
-    },
-    {
-      "code": "fr",
-      "htmlLang": "fr",
-      "nativeName": "Français",
-      "suppressTranslate": false
-    },
-    {
-      "code": "cs",
-      "htmlLang": "cs",
-      "nativeName": "Čeština",
-      "suppressTranslate": false
-    },
-    {
-      "code": "la",
-      "htmlLang": "la",
-      "nativeName": "Latina",
-      "suppressTranslate": false
     }
   ],
   "defaults": {

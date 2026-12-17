@@ -43,7 +43,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DIST_DIR = path.join(ROOT_DIR, 'dist');
-const ASSET_VER = '20261214e';
+const ASSET_VER = '20261216a';
 
 /* --------------------------------------------------------------------------
  * SECTION 1: PORTAL COPY DICTIONARY (`en-US` STANDARD, ZERO CONSUMER JARGON!)
@@ -80,263 +80,6 @@ const PORTAL_LOCALES = [
     notFoundHeading: 'We Could Not Find That Settings Page',
     notFoundBody: 'Return to the main RaggieSoft Settings control center to adjust your language, reading, and audio preferences.',
     notFoundCta: 'Open RaggieSoft Settings'
-  },
-  {
-    code: 'x-valdauran',
-    htmlLang: 'x-valdauran',
-    ogLocale: 'en_US',
-    suppressTranslate: true,
-    nativeName: 'Valdauràn',
-    metaTitle: 'Preferèncias RaggieSoft — Lenga, Lectura & Audio',
-    metaDesc:
-      'Reglatz vòstra lenga, la luminositat, la barra superiora, la tipografia de lectura e lo son tras tot RaggieSoft sens cap de compte.',
-    heroBadge: 'PREFERÈNCIAS UNIFICADAS • AUTOMATIC & SENS COMPTE',
-    heroTitle: 'Preferèncias RaggieSoft',
-    heroLead:
-      'Causissètz un sol còp vòstra lenga, l’aparéncia, la tipografia dels romans e las opcions musicalas — memorizadas automaticament tras tota la ret RaggieSoft.',
-    navHub: 'Portàl RaggieSoft',
-    navBooks: 'Book Reader',
-    navMusic: 'The Listening Room',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Dobrir lo menú de navigacion',
-    skipLabel: 'Anar a las preferèncias',
-    footApps: 'Aplicacions de burèu',
-    footPrivacy: 'Politica de vida privada',
-    footTerms: 'Condicions d’utilizacion',
-    footAi: 'Transparéncia IA',
-    fictionLabel: 'Mencion d’Òbra de Ficcion :',
-    fictionBody: 'Totes los romans, racontes, personatges, gropes musicals, biografias, universitats (incluses CPI e VDU), republicas e monuments (incluses Republica de Valdaura e Castèld de Pieralta), societats (OmniCorp, Apex Records), rets de transpòrt e tota entitat portant « LLC », « Trust » o « Holdings » dins l’univèrs RaggieSoft son d’òbras de ficcion. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives e RaggieSoft Story Crossroads son de noms de marca creatius personals de Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logicial jos licéncia MIT ; òbras creativas jos licéncia CC BY-SA 4.0.',
-    notFoundTitle: 'Pagina Introbabla — Preferèncias RaggieSoft',
-    notFoundHeading: ' Avèm Pas Trobat Aquela Pagina',
-    notFoundBody: 'Tornatz al centre principal de las Preferèncias RaggieSoft.',
-    notFoundCta: 'Dobrir las Preferèncias'
-  },
-  {
-    code: 'fr-ca',
-    htmlLang: 'fr-CA',
-    ogLocale: 'fr_CA',
-    nativeName: 'Français (CA)',
-    metaTitle: 'Paramètres RaggieSoft — Langue, lecture et audio',
-    metaDesc:
-      'Réglez votre langue, la luminosité, la barre supérieure, la typographie de lecture et l’audio sur tout RaggieSoft sans créer de compte.',
-    heroBadge: 'PRÉFÉRENCES UNIFIÉES • AUTOMATIQUE ET SANS COMPTE',
-    heroTitle: 'Paramètres RaggieSoft',
-    heroLead:
-      'Choisissez votre langue, l’éclairage, la disposition des barres, vos polices de lecture et vos préférences musicales au même endroit.',
-    navHub: 'Accueil RaggieSoft',
-    navBooks: 'Lecteur de livres',
-    navMusic: 'Salle d’écoute',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Ouvrir le menu de navigation',
-    skipLabel: 'Aller aux paramètres',
-    footApps: 'Applications de bureau',
-    footPrivacy: 'Politique de confidentialité',
-    footTerms: 'Conditions d’utilisation',
-    footAi: 'Transparence IA',
-    fictionLabel: 'Avis d’œuvre de fiction :',
-    fictionBody: 'L’ensemble des romans, récits, personnages, groupes de musique, biographies, universités (dont CPI et VDU), républiques et lieux (dont Republica de Valdaura et Castèld de Pieralta), entreprises (dont OmniCorp et Apex Records), réseaux de transport et toute entité portant la mention « LLC », « Trust » ou « Holdings » dans l’univers RaggieSoft relèvent de la fiction. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads sont des noms de marque créatifs personnels de Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logiciel sous licence MIT ; œuvres créatives sous licence CC BY-SA 4.0.',
-    notFoundTitle: 'Page introuvable — Paramètres RaggieSoft',
-    notFoundHeading: 'Cette page de paramètres est introuvable',
-    notFoundBody: 'Revenez au tableau principal des Paramètres RaggieSoft.',
-    notFoundCta: 'Ouvrir les Paramètres RaggieSoft'
-  },
-  {
-    code: 'en-gb',
-    htmlLang: 'en-GB',
-    ogLocale: 'en_GB',
-    nativeName: 'English (UK)',
-    metaTitle: 'RaggieSoft Settings — Language, Reading & Audio',
-    metaDesc:
-      'Tailor your language, colour contrast, top bar layout, Book Reader typography, and Listening Room audio across RaggieSoft with no account needed.',
-    heroBadge: 'UNIFIED PREFERENCES • AUTOMATIC & ACCOUNT-FREE',
-    heroTitle: 'RaggieSoft Settings',
-    heroLead:
-      'Set your language, colour contrast, top bar layout, reading typography, and music preferences once — remembered automatically across RaggieSoft.',
-    navHub: 'RaggieSoft Hub',
-    navBooks: 'Book Reader',
-    navMusic: 'The Listening Room',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Open navigation menu',
-    skipLabel: 'Skip to settings',
-    footApps: 'Desktop Apps',
-    footPrivacy: 'Privacy Policy',
-    footTerms: 'Terms of Service',
-    footAi: 'AI Transparency',
-    fictionLabel: 'Work of Fiction Disclaimer:',
-    fictionBody: 'All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing “LLC”, “Trust”, or “Holdings” across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the MIT License; creative works licensed under CC BY-SA 4.0.',
-    notFoundTitle: 'Page Not Found — RaggieSoft Settings',
-    notFoundHeading: 'We Could Not Find That Settings Page',
-    notFoundBody: 'Return to the main RaggieSoft Settings hub.',
-    notFoundCta: 'Open RaggieSoft Settings'
-  },
-  {
-    code: 'en-ca',
-    htmlLang: 'en-CA',
-    ogLocale: 'en_CA',
-    nativeName: 'English (CA)',
-    metaTitle: 'RaggieSoft Settings — Language, Reading & Audio',
-    metaDesc:
-      'Tailor your language, colour contrast, top bar layout, Book Reader typography, and Listening Room audio across RaggieSoft with no account needed.',
-    heroBadge: 'UNIFIED PREFERENCES • AUTOMATIC & ACCOUNT-FREE',
-    heroTitle: 'RaggieSoft Settings',
-    heroLead:
-      'Set your language, colour contrast, top bar layout, reading typography, and music preferences once — remembered automatically across RaggieSoft.',
-    navHub: 'RaggieSoft Hub',
-    navBooks: 'Book Reader',
-    navMusic: 'The Listening Room',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Open navigation menu',
-    skipLabel: 'Skip to settings',
-    footApps: 'Desktop Apps',
-    footPrivacy: 'Privacy Policy',
-    footTerms: 'Terms of Service',
-    footAi: 'AI Transparency',
-    fictionLabel: 'Work of Fiction Disclaimer:',
-    fictionBody: 'All novels, stories, characters, bands, biographies, universities (including Commonwealth Polytechnic Institute / CPI and Virginia Dominion University / VDU), republics and landmarks (including Republica de Valdaura and Castèld de Pieralta), corporations (including OmniCorp and Apex Records), transit agencies, and any entity bearing “LLC”, “Trust”, or “Holdings” across the RaggieSoft universe are works of fiction. Any resemblance to actual persons, living or dead, institutions, businesses, or events is purely coincidental. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives, and RaggieSoft Story Crossroads are personal creative brand names of Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software licensed under the MIT License; creative works licensed under CC BY-SA 4.0.',
-    notFoundTitle: 'Page Not Found — RaggieSoft Settings',
-    notFoundHeading: 'We Could Not Find That Settings Page',
-    notFoundBody: 'Return to the main RaggieSoft Settings hub.',
-    notFoundCta: 'Open RaggieSoft Settings'
-  },
-  {
-    code: 'de',
-    htmlLang: 'de',
-    ogLocale: 'de_DE',
-    nativeName: 'Deutsch',
-    metaTitle: 'RaggieSoft Einstellungen — Sprache, Lesen & Audio',
-    metaDesc:
-      'Passen Sie Sprache, Helligkeit, Symbolleiste, Schriftarten im Book Reader und Audio in The Listening Room ohne Benutzerkonto für ganz RaggieSoft an.',
-    heroBadge: 'ZENTRALE EINSTELLUNGEN • AUTOMATISCH & OHNE KONTO',
-    heroTitle: 'RaggieSoft Einstellungen',
-    heroLead:
-      'Legen Sie Sprache, Darstellung, Leseschrift und Musikoptionen an einem zentralen Ort für das gesamte RaggieSoft-Netzwerk fest.',
-    navHub: 'RaggieSoft Portal',
-    navBooks: 'Book Reader',
-    navMusic: 'The Listening Room',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Navigationsmenü öffnen',
-    skipLabel: 'Zu den Einstellungen springen',
-    footApps: 'Desktop-Apps',
-    footPrivacy: 'Datenschutzerklärung',
-    footTerms: 'Nutzungsbedingungen',
-    footAi: 'KI-Transparenz',
-    fictionLabel: 'Hinweis zu fiktiven Werken:',
-    fictionBody: 'Alle Romane, Geschichten, Figuren, Bands, Biografien, Universitäten (einschließlich CPI und VDU), Republiken und Schauplätze (einschließlich Republica de Valdaura und Castèld de Pieralta), Unternehmen (OmniCorp, Apex Records), Verkehrsbetriebe sowie jede Bezeichnung mit „LLC“, „Trust“ oder „Holdings“ im RaggieSoft-Universum sind frei erfunden. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives und RaggieSoft Story Crossroads sind persönliche kreative Markennamen von Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software unter MIT-Lizenz; kreative Werke unter CC BY-SA 4.0.',
-    notFoundTitle: 'Seite nicht gefunden — RaggieSoft Einstellungen',
-    notFoundHeading: 'Diese Einstellungsseite wurde nicht gefunden',
-    notFoundBody: 'Kehren Sie zur Hauptseite der RaggieSoft Einstellungen zurück.',
-    notFoundCta: 'Zu den Einstellungen'
-  },
-  {
-    code: 'fr',
-    htmlLang: 'fr',
-    ogLocale: 'fr_FR',
-    nativeName: 'Français',
-    metaTitle: 'Paramètres RaggieSoft — Langue, lecture et audio',
-    metaDesc:
-      'Réglez votre langue, la luminosité, la barre supérieure, la typographie de lecture et l’audio sur tout RaggieSoft sans créer de compte.',
-    heroBadge: 'PRÉFÉRENCES UNIFIÉES • AUTOMATIQUE ET SANS COMPTE',
-    heroTitle: 'Paramètres RaggieSoft',
-    heroLead:
-      'Choisissez votre langue, l’éclairage, la disposition des barres, vos polices de lecture et vos préférences musicales au même endroit.',
-    navHub: 'Accueil RaggieSoft',
-    navBooks: 'Lecteur de livres',
-    navMusic: 'Salle d’écoute',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Ouvrir le menu de navigation',
-    skipLabel: 'Aller aux paramètres',
-    footApps: 'Applications de bureau',
-    footPrivacy: 'Politique de confidentialité',
-    footTerms: 'Conditions d’utilisation',
-    footAi: 'Transparence IA',
-    fictionLabel: 'Avis d’œuvre de fiction :',
-    fictionBody: 'L’ensemble des romans, récits, personnages, groupes de musique, biographies, universités (dont CPI et VDU), républiques et lieux (dont Republica de Valdaura et Castèld de Pieralta), entreprises (dont OmniCorp et Apex Records), réseaux de transport et toute entité portant la mention « LLC », « Trust » ou « Holdings » dans l’univers RaggieSoft relèvent de la fiction. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads sont des noms de marque créatifs personnels de Michael P. Ragsdale.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Logiciel sous licence MIT ; œuvres créatives sous licence CC BY-SA 4.0.',
-    notFoundTitle: 'Page introuvable — Paramètres RaggieSoft',
-    notFoundHeading: 'Cette page de paramètres est introuvable',
-    notFoundBody: 'Revenez au tableau principal des Paramètres RaggieSoft.',
-    notFoundCta: 'Ouvrir les Paramètres RaggieSoft'
-  },
-  {
-    code: 'cs',
-    htmlLang: 'cs',
-    ogLocale: 'cs_CZ',
-    nativeName: 'Čeština',
-    metaTitle: 'Nastavení RaggieSoft — Jazyk, čtení a zvuk',
-    metaDesc:
-      'Přizpůsobte si jazyk, jas, horní lištu, písmo čtečky knih a zvuk Poslechové místnosti napříč sítí RaggieSoft bez nutnosti účtu.',
-    heroBadge: 'JEDNOTNÉ NASTAVENÍ • AUTOMATICKY A BEZ ÚČTU',
-    heroTitle: 'Nastavení RaggieSoft',
-    heroLead:
-      'Nastavte si jazyk, vzhled, písmo pro čtení románů a hudební předvolby na jednom místě pro celou síť RaggieSoft.',
-    navHub: 'Portál RaggieSoft',
-    navBooks: 'Čtečka knih',
-    navMusic: 'Poslechová místnost',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Otevřít navigační nabídku',
-    skipLabel: 'Přejít na nastavení',
-    footApps: 'Aplikace pro počítač',
-    footPrivacy: 'Ochrana soukromí',
-    footTerms: 'Podmínky užití',
-    footAi: 'Transparentnost AI',
-    fictionLabel: 'Upozornění na fiktivní dílo:',
-    fictionBody: 'Všechny romány, příběhy, postavy, kapely, životopisy, univerzity (včetně CPI a VDU), republiky a památky (včetně Republica de Valdaura a Castèld de Pieralta), společnosti (OmniCorp, Apex Records), dopravní podniky i jakékoli názvy obsahující „LLC“, „Trust“ či „Holdings“ ve světě RaggieSoft jsou fiktivní. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives a RaggieSoft Story Crossroads jsou osobní tvůrčí značky Michaela P. Ragsdala.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Software pod licencí MIT; tvůrčí díla pod licencí CC BY-SA 4.0.',
-    notFoundTitle: 'Stránka nenalezena — Nastavení RaggieSoft',
-    notFoundHeading: 'Tuto stránku nastavení se nepodařilo najít',
-    notFoundBody: 'Vraťte se na hlavní stránku Nastavení RaggieSoft.',
-    notFoundCta: 'Otevřít Nastavení RaggieSoft'
-  },
-  {
-    code: 'la',
-    htmlLang: 'la',
-    ogLocale: 'la_VA',
-    nativeName: 'Latina',
-    metaTitle: 'Temperamenta RaggieSoft — Lingua, Lectio & Sonus',
-    metaDesc:
-      'Constitue linguam, lumen, ordinem regulae, litteras Lectoris Librorum et sonum Conclavis Auditionis per omnia RaggieSoft.',
-    heroBadge: 'TEMPERAMENTA CONIUNCTA • SPONTE SERVATA',
-    heroTitle: 'Temperamenta RaggieSoft',
-    heroLead:
-      'Elige semel linguam, speciem lucis, formam litterarum atque optiones musicas per totum rete RaggieSoft.',
-    navHub: 'Vestibulum RaggieSoft',
-    navBooks: 'Book Reader',
-    navMusic: 'The Listening Room',
-    navBackstage: 'Backstage',
-    navValdaura: 'Republica de Valdaura',
-    navPieralta: 'Castèld de Pieralta',
-    menuToggleLabel: 'Aperi indicem navigationis',
-    skipLabel: 'Transi ad temperamenta',
-    footApps: 'Instrumenta Computatri',
-    footPrivacy: 'Lex Secreti',
-    footTerms: 'Leges Usus',
-    footAi: 'Ratio Artis Machinalis',
-    fictionLabel: 'Monitum de Opere Ficto:',
-    fictionBody: 'Omnes fabulae, personae, greges musici, vitae, academiae (inter quas CPI et VDU), res publicae et monumenta (inter quae Republica de Valdaura et Castèld de Pieralta), societates (OmniCorp, Apex Records) atque nomina cum « LLC », « Trust » vel « Holdings » per orbem RaggieSoft ficta sunt. RaggieSoft, RaggieSoft Home, Engine Room Records, Ocean View Archives et RaggieSoft Story Crossroads nomina propria Michaelis P. Ragsdale sunt.',
-    licenseLine: '© 2026 Michael P. Ragsdale / RaggieSoft. Programmata sub licentia MIT; opera creativa sub CC BY-SA 4.0.',
-    notFoundTitle: 'Pagina Non Inventa — Temperamenta RaggieSoft',
-    notFoundHeading: 'Haec Pagina Non Inventa Est',
-    notFoundBody: 'Redi ad sedem primariam Temperamentorum RaggieSoft.',
-    notFoundCta: 'Aperi Temperamenta'
   }
 ];
 
@@ -1065,23 +808,10 @@ function buildAll() {
       errors.push(`[${loc.code}] metaDesc exceeds 155 chars (${loc.metaDesc.length}): ${loc.metaDesc}`);
     }
 
-    const locDir = path.join(DIST_DIR, '_locales', loc.code);
-    fs.mkdirSync(locDir, { recursive: true });
-
     const indexHtml = renderPortalHtml(loc, false);
     const notFoundHtml = renderPortalHtml(loc, true);
-
-    if (loc.suppressTranslate && !indexHtml.includes('content="notranslate"')) {
-      errors.push(`[${loc.code}] Missing <meta name="google" content="notranslate" />`);
-    }
-
-    fs.writeFileSync(path.join(locDir, 'index.html'), indexHtml, 'utf8');
-    fs.writeFileSync(path.join(locDir, '404.html'), notFoundHtml, 'utf8');
-
-    if (loc.code === 'en-us') {
-      fs.writeFileSync(path.join(DIST_DIR, 'index.html'), indexHtml, 'utf8');
-      fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf8');
-    }
+    fs.writeFileSync(path.join(DIST_DIR, 'index.html'), indexHtml, 'utf8');
+    fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf8');
   }
 
   const schemaJsonStr = JSON.stringify(buildSchemaJson(), null, 2) + '\n';
@@ -1133,13 +863,8 @@ if (process.argv.includes('--serve')) {
   http
     .createServer((req, res) => {
       const u = new URL(req.url || '/', `http://localhost:${port}`);
-      const qLang = (u.searchParams.get('lang') || '').toLowerCase();
-      const cookieMatch = (req.headers.cookie || '').match(/rs_valdaura_locale=([^;]+)/);
-      const cLang = cookieMatch ? decodeURIComponent(cookieMatch[1]).toLowerCase() : '';
-      const activeLang = qLang || cLang || 'en-us';
-      let rel = u.pathname === '/' ? '/index.html' : u.pathname;
-      let candidate = path.join(DIST_DIR, '_locales', activeLang, rel);
-      if (!fs.existsSync(candidate)) candidate = path.join(DIST_DIR, rel);
+      const rel = u.pathname === '/' ? '/index.html' : u.pathname;
+      const candidate = path.join(DIST_DIR, rel);
       if (!fs.existsSync(candidate) || fs.statSync(candidate).isDirectory()) {
         res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
         res.end(fs.readFileSync(path.join(DIST_DIR, '404.html')));
